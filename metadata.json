@@ -1,0 +1,6 @@
+{
+  "name": "Al Aseel Hotel — Doha",
+  "description": "Explore Al Aseel Hotel (فندق الأصيل) in Doha: live rate comparisons, room availability, verified guest reviews, amenities, and nearby hotel alternatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
